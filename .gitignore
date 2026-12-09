@@ -1,0 +1,5 @@
+vet_clinic_schema.sql
+*.env
+.env
+*.dump
+*.backup
